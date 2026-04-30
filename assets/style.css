@@ -1,0 +1,164 @@
+:root {
+    --primary-color: #007bff; /* A vibrant blue for primary actions and branding */
+    --secondary-color: #6c757d; /* A muted gray for secondary elements */
+    --accent-color: #28a745; /* Green for success/positive actions */
+    --background-color: #f8f9fa; /* Light gray for general background */
+    --surface-color: #ffffff; /* White for card backgrounds and main content areas */
+    --text-color: #343a40; /* Dark gray for primary text */
+    --light-text-color: #6c757d; /* Lighter gray for secondary text */
+    --border-color: #dee2e6; /* Light border color */
+    --shadow-color: rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    --font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+}
+
+.main {
+    background-color: var(--background-color);
+    padding: 20px;
+}
+
+.stButton>button {
+    width: auto; /* Allow buttons to size based on content */
+    padding: 10px 20px;
+    border-radius: 8px;
+    height: auto;
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.stButton>button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: var(--surface-color); /* White footer background */
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    box-shadow: 0 -2px 10px var(--shadow-color);
+    z-index: 100;
+}
+
+/* Sidebar Styling */
+.sidebar .sidebar-content {
+    background-color: var(--surface-color);
+    padding: 20px;
+    box-shadow: 2px 0 10px var(--shadow-color);
+}
+
+.sidebar-header {
+    font-weight: bold;
+    font-size: 28px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sidebar-subtext {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 15px;
+    color: var(--secondary-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Streamlit specific component styling */
+.stTextInput>div>div>input,
+.stSelectbox>div>div>select,
+.stMultiSelect>div>div>div,
+.stTextArea>div>div>textarea {
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 1em;
+    width: 100%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+}
+
+.stTextInput>label,
+.stSelectbox>label,
+.stMultiSelect>label,
+.stTextArea>label,
+.stSlider>label {
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+/* Cards/Containers */
+.stAlert, .stInfo, .stWarning, .stSuccess {
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+.stAlert { background-color: #fff3cd; color: #856404; border-color: #ffeeba; }
+.stInfo { background-color: #d1ecf1; color: #0c5460; border-color: #bee5eb; }
+.stWarning { background-color: #fff3cd; color: #856404; border-color: #ffeeba; }
+.stSuccess { background-color: #d4edda; color: #155724; border-color: #c3e6cb; }
+
+/* Metrics */
+.stMetric {
+    background-color: var(--surface-color);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px var(--shadow-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-color);
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* Table styling (for st.table and st.dataframe) */
+.stTable > div, .stDataFrame > div {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+.stTable table, .stDataFrame table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.stTable th, .stDataFrame th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.stTable td, .stDataFrame td {
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+}
+
+.stTable tr:hover, .stDataFrame tr:hover {
+    background-color: #f1f1f1;
+}
